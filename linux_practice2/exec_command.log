@@ -1,0 +1,54 @@
+    1  docker start debian
+    2  vi README.md
+    3  cat README.md
+    4  mkdir -p linux_practice2/documents
+    5  touch linux_practice2/documents/beyond{01..50}.md
+    6  ls
+    7  mkdir linux_practice2/trash
+    8  mv linux_practice2/documents/beyond{20..40}.md linux_practice2/trash/
+    9  touch linux_practice2/.gitignore
+   10  vi linux_practice2/.gitignore
+   11  history 300 > linux_practice2/exec_command.log
+   12  cd /root/server_lesson
+   13  tree
+   14  apt install -y tree
+   15  tree
+   16  ls
+   17  cd ..
+   18  tree
+   19  cd ..
+   20  tree
+   21  cd sever_lesson
+   22  ls
+   23  cd home
+   24  ls
+   25  cd sever_lesson
+   26  cd ..
+   27  cd sever_lesson
+   28  cd ..
+   29  cd sever_lesson
+   30  cd server_lesson
+   31  cd home
+   32  cd server_lesson
+   33  cd server_lesson
+   34  cd home
+   35  ls
+   36  cd ..
+   37  ;s
+   38  ls
+   39  cd linux_practice2
+   40  ls
+   41  cd documents
+   42  ls
+   43  cd /root
+   44  ls
+   45  cd server_lesson
+   46  ls
+   47  mkdir -p linux_practice2/documents
+   48  ls
+   49  touch linux_practice2/documents/beyond{01..50}.md
+   50  mkdir linux_practice2/trash
+   51  mv linux_practice2/documents/beyond{20..40}.md linux_practice2/trash/
+   52  touch linux_practice2/.gitignore
+   53  vi linux_practice2/.gitignore
+   54  history 300 > linux_practice2/exec_command.log
